@@ -99,7 +99,11 @@ ros2 run dofarm <trajectory_node_name>
 
 | View | Description |
 |------|-------------|
-| **Gazebo Ignition Fortress** | Arm following a square trajectory in simulation |
+| **Gazebo Ignition Fortress**
+
+https://github.com/user-attachments/assets/83b6f50d-aed4-4c79-ad54-c06d11512453
+
+| Arm following a square trajectory in simulation |
 | **RViz2** | Joint states and TF frames visualized in real-time |
 | **Camera Feed** | Live image stream from the mounted camera sensor |
 
