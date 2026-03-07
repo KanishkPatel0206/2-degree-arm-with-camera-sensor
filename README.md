@@ -7,7 +7,7 @@ A ROS 2 simulation of a **2-degree-of-freedom robotic arm** equipped with a came
 ## 📸 Previews
 
 ### Gazebo Ignition Fortress
-https://private-user-images.githubusercontent.com/251115775/559689947-9c46f028-2f54-4c17-a6fd-90d99108591d.png
+![Gazebo View](https://private-user-images.githubusercontent.com/251115775/559689947-9c46f028-2f54-4c17-a6fd-90d99108591d.png)
 
 ### RViz2 Visualization
 ![RViz2 View](https://private-user-images.githubusercontent.com/251115775/559689982-432ea84f-8693-423f-a8e0-0cec3b4bbc36.png)
@@ -97,15 +97,21 @@ ros2 run dofarm <trajectory_node_name>
 
 ## 🎥 Demo Videos
 
-| View | Description |
-|------|-------------|
-| **Gazebo Ignition Fortress**
+### Gazebo Ignition Fortress — Arm following a square trajectory
 
-https://github.com/user-attachments/assets/83b6f50d-aed4-4c79-ad54-c06d11512453
 
-| Arm following a square trajectory in simulation |
-| **RViz2** | Joint states and TF frames visualized in real-time |
-| **Camera Feed** | Live image stream from the mounted camera sensor |
+
+---
+
+### RViz2 — Joint states and TF frames visualized in real-time
+
+<!-- Add RViz2 demo video here -->
+
+---
+
+### Camera Feed — Live image stream from the mounted camera sensor
+
+<!-- Add camera feed video here -->
 
 ---
 
