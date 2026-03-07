@@ -7,7 +7,7 @@ A ROS 2 simulation of a **2-degree-of-freedom robotic arm** equipped with a came
 ## 📸 Previews
 
 ### Gazebo Ignition Fortress
-![Gazebo View](https://private-user-images.githubusercontent.com/251115775/559689947-9c46f028-2f54-4c17-a6fd-90d99108591d.png)
+https://private-user-images.githubusercontent.com/251115775/559689947-9c46f028-2f54-4c17-a6fd-90d99108591d.png
 
 ### RViz2 Visualization
 ![RViz2 View](https://private-user-images.githubusercontent.com/251115775/559689982-432ea84f-8693-423f-a8e0-0cec3b4bbc36.png)
