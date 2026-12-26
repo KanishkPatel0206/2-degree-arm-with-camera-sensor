@@ -22,7 +22,7 @@ setup(
     zip_safe=True,
     maintainer='root',
     maintainer_email='root@todo.todo',
-    description='TODO: Package description',
+    description='ROS 2 simulation of a 2-DOF robotic arm',
     license='TODO: License declaration',
     extras_require={
         'test': [
